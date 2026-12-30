@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="he" dir="rtl" data-base="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forge Studio: אולפן AI חינמי לתמונות ולווידאו, על המחשב שלכם</title>
+<meta name="description" content="חינם ובקוד פתוח. מציירים תמונה, מזיזים אותה, נותנים לה קול ועורכים את הסרט, הכול בחלון אחד, על מחשב עם כרטיס מסך של 8GB.">
+<meta name="theme-color" content="#E2E9E6">
+<link rel="canonical" href="https://shai7net.github.io/forge-studio/he/">
+<link rel="alternate" hreflang="en" href="https://shai7net.github.io/forge-studio/">
+<link rel="alternate" hreflang="he" href="https://shai7net.github.io/forge-studio/he/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Forge Studio: אולפן AI חינמי לתמונות ולווידאו, על המחשב שלכם">
+<meta property="og:description" content="חינם ובקוד פתוח. מציירים תמונה, מזיזים אותה, נותנים לה קול ועורכים את הסרט, הכול בחלון אחד, על מחשב עם כרטיס מסך של 8GB.">
+<meta property="og:image" content="https://shai7net.github.io/forge-studio/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../media/icon.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../fonts/frank-ruhl-libre-hebrew.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="../fonts/assistant-hebrew.woff2">
+<link rel="preload" as="image" href="../media/pond.webp">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+
+<header class="top">
+  <a class="brand" href="#main"><img src="../media/icon.webp" width="40" height="40" alt=""><span>Forge Studio</span></a>
+  <nav aria-label="Forge Studio">
+    <a href="#s1">איך זה עובד</a><a href="#film">הסרט</a><a href="#time">על 8GB</a><a href="#install">התקנה</a>
+  </nav>
+  <a class="other" href="../" hreflang="en" lang="en">English</a>
+</header>
+
+<main id="main">
+<section class="hero" id="s0" data-clip="0">
+  <div class="hero-say">
+    <h1>ממשפט אחד לסרט גמור, בחלון אחד.</h1>
+    <p class="lede">Forge Studio הוא אולפן AI חינמי ובקוד פתוח לתמונות ולווידאו. הוא רץ על המחשב שלכם, וכרטיס מסך של 8GB מספיק.</p>
+    <p class="cta"><a class="btn main" href="#install">התקנה עם Pinokio</a><a class="btn" href="https://github.com/Shai7net/forge-studio">להורדה מ-GitHub</a></p>
+  </div>
+  <div class="hero-show">
+    <div class="frame" id="frame">
+      <video id="pond" muted loop playsinline preload="metadata" src="../media/pond.mp4" aria-label="בית קטן ועקום מגזע עץ, ליד אגם ביער מתחת לירח מלא"></video>
+      <div class="pic" id="pic"><img src="../media/pond.webp" width="1600" height="900" alt="בית קטן ועקום מגזע עץ, ליד אגם ביער מתחת לירח מלא" draggable="false"></div>
+    </div>
+    <p class="hint" id="hint"><span class="by-mouse">את התמונה הזאת צייר Forge Studio. גררו אותה למטה אל ציר הזמן.</span><span class="by-touch">את התמונה הזאת צייר Forge Studio. הקישו עליה כדי לשלוח אותה לציר הזמן.</span> <button type="button" class="link" id="drop">או שהיא תרד לבד</button><span class="then" aria-live="polite">עכשיו זה שוט. גללו למטה כדי לראות איך נעשה שאר הסרט.</span></p>
+  </div>
+</section>
+
+<section class="step" id="s1" data-clip="1">
+  <div class="say">
+    <h2>הוא התחיל כמשפט אחד.</h2>
+    <p>מתארים מישהו בכל שפה, ו-Characters מצייר אותו מכל צד. הציור ממשיך איתו לכל כלי אחר, ולכן הוא נשאר אותה צפרדע בכל שוט.</p>
+    <p class="wrote" dir="ltr" lang="en" id="sentence">A <button type="button" data-at=".52,.52">plump, very old frog wizard</button> with <button type="button" data-at=".53,.275">glossy moss-green skin, a cream throat</button>, heavy eyelids over <button type="button" data-at=".55,.205">huge amber eyes</button> and a <button type="button" data-at=".55,.24">wry half smile</button>, in a <button type="button" data-at=".5,.62">worn indigo velvet robe</button> with <button type="button" data-at=".62,.88">a ragged silver hem</button>, <button type="button" data-at=".5,.1">a tall bent pointed hat with a wide brim</button>, and <button type="button" data-at=".115,.36">a crooked willow staff</button> that holds <button type="button" data-at=".155,.185">one small glowing drop</button>: a real film creature, photographed.</p>
+    <p class="fact">צויר ב-FLUX 3 Klein תוך כדקה.</p>
+    <button type="button" class="see" data-app="character">איך זה נראה בתוכנה</button>
+  </div>
+  <div class="stage free" id="turn">
+    <div class="live" role="slider" tabindex="0" aria-label="גררו כדי לסובב אותו" aria-valuemin="0" aria-valuemax="360" aria-valuenow="0">
+      <img data-view="front" src="../media/frog-front.webp" width="959" height="1200" alt="הקוסם הצפרדע מלפנים, מהצד ומאחור" draggable="false">
+      <img data-view="side" src="../media/frog-side.webp" width="541" height="1200" alt="" draggable="false">
+      <img data-view="back" src="../media/frog-back.webp" width="927" height="1200" alt="" draggable="false">
+      <img data-view="side2" src="../media/frog-side.webp" width="541" height="1200" alt="" draggable="false">
+      <i class="spot" aria-hidden="true"></i>
+    </div>
+    <p class="do">גררו כדי לסובב אותו</p>
+  </div>
+</section>
+
+<section class="step" id="s2" data-clip="2">
+  <div class="say">
+    <h2>ואז ביקשו מהתמונה לזוז.</h2>
+    <p>נותנים ל-Video Studio תמונה וכותבים מה קורה עכשיו. באותו טאב יוצרים גם וידאו ממילים בלבד, מחליפים את המקום שמסביב לאנשים, ומכניסים דמות שלכם לסרטון שצילמתם.</p>
+    <p class="wrote" dir="ltr" lang="en">The old frog wizard turns the brass handle and pulls the round green door open, warm golden light pours out over him.</p>
+    <p class="fact">נוצר ב-Wan 2.2. חמש שניות לוקחות בערך 6 דקות על 8GB.</p>
+    <button type="button" class="see" data-app="door">איך זה נראה בתוכנה</button>
+  </div>
+  <div class="stage" id="door">
+    <div class="live"><video muted playsinline preload="none" poster="../media/door.webp" data-src="../media/door.mp4"></video>
+      <label class="scrub"><span>לפתוח את הדלת</span><input type="range" min="0" max="1000" value="0" dir="ltr"></label></div>
+  </div>
+</section>
+
+<section class="step" id="s3" data-clip="3">
+  <div class="say">
+    <h2>כדי לעוף, מציירים את הדרך.</h2>
+    <p>Deforum מזיז מצלמה בתוך עולם בזמן שהוא מצייר אותו. ב-Map Key מציירים את המסלול במבט מלמעלה. זה המסלול של הטיסה הזאת ממש: משכו את המצלמה לאורכו.</p>
+    <p class="fact">עם Audio Keyframes שיר יכול להזיז את המצלמה במקומכם.</p>
+    <button type="button" class="see" data-app="flight">איך זה נראה בתוכנה</button>
+  </div>
+  <div class="stage" id="flight">
+    <div class="live"><video muted playsinline preload="none" poster="../media/cut/flight.jpg" data-src="../media/flight.mp4"></video>
+      <div class="map" dir="ltr"><svg viewBox="150 92 380 588" role="slider" tabindex="0" aria-label="המצלמה לאורך המסלול" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><g class="grid"></g><path class="way"/><path class="gone"/><g class="pts"></g><g class="cam"><circle r="34"/><path d="M0-19 13 13 0 6-13 13Z"/></g></svg></div></div>
+  </div>
+</section>
+
+<section class="worlds" id="s4" data-clip="4">
+  <div class="say wide">
+    <h2>הוא הלך דרך שלושה עולמות.</h2>
+    <p>Simulation 360 מצייר מקום שלם מסביבכם. תולים שער במקום אחד, והוא נפתח אל הבא. הביטו סביב, ואז עברו דרכו.</p>
+  </div>
+  <div class="stage full" id="pano">
+    <div class="live"><canvas role="img" aria-label="מבט אל קתדרלה שקועה דרך שער שעומד במדבר של זכוכית ירוקה"></canvas><p class="do">גררו כדי להביט סביב</p><button type="button" class="btn main walk">לעבור דרך השער</button></div>
+  </div>
+  <div class="under"><p class="fact">שלוש תמונות שצייר Forge Studio, מוצגות חי בדפדפן שלכם. בתוכנה אפשר להוסיף לעולם גם גשם, חפצים, דמויות מדברות ומצלמה מוקלטת.</p><button type="button" class="see" data-app="worlds" data-stage="pano">איך זה נראה בתוכנה</button></div>
+</section>
+
+<section class="step flip" id="s5" data-clip="5">
+  <div class="say">
+    <h2>הוא רקד פעם אחת. הריקוד החליף בגדים.</h2>
+    <p>AnimateDiff לוקח מהסרטון רק את התנועה. הצללית הופכת למסכה, ואת המסכה ממלאים במה שמבקשים. הוא קיבל גחליליות.</p>
+    <p class="fact">ריקוד אחד, שלוש שכבות, פריים אחר פריים.</p>
+    <button type="button" class="see" data-app="fire">איך זה נראה בתוכנה</button>
+  </div>
+  <div class="stage" id="wipe">
+    <div class="live" dir="ltr"><canvas width="960" height="540"></canvas><video muted loop playsinline preload="none" data-src="../media/dance3.mp4"></video>
+      <span class="tag a">הריקוד</span><span class="tag b">הצללית שלו</span><span class="tag c">גחליליות</span>
+      <button type="button" class="line" role="slider" aria-label="הריקוד / הצללית שלו" aria-valuemin="0" aria-valuemax="100"></button><button type="button" class="line" role="slider" aria-label="הצללית שלו / גחליליות" aria-valuemin="0" aria-valuemax="100"></button></div>
+  </div>
+</section>
+
+<section class="strata" id="s6" data-clip="6">
+  <div class="stage night" id="chain">
+    <div class="live"><canvas role="img" aria-label="ואז כל רגע ממנו נשמר."></canvas></div>
+  </div>
+  <div class="say over">
+    <h2>ואז כל רגע ממנו נשמר.</h2>
+    <p>Time Strata גוזר את הרקדן מכל פריים ומעמיד את הפריימים זה מאחורי זה. כמה שניות הופכות למשהו שאפשר להסתובב סביבו.</p>
+    <label class="spread"><span>רגע אחד</span><input type="range" min="0" max="100" value="0" aria-label="כמה רחוק הרגעים עומדים זה מזה" dir="ltr"><span>כל הרגעים</span></label>
+    <p class="fact">גרסה קטנה עם 32 רגעים, מצוירת חי בדפדפן שלכם. בזו שבסרט יש 241.</p>
+    <button type="button" class="see" data-app="strata" data-stage="chain">איך זה נראה בתוכנה</button>
+  </div>
+  <p class="do">גררו כדי להסתובב סביבו</p>
+</section>
+
+<section class="step" id="s7" data-clip="7">
+  <div class="say">
+    <h2>אפילו הקול שלו הוקלד.</h2>
+    <p>כותבים שורה, בוחרים קול, והפנים עוקבות אחריו: שפתיים, נשימה והכול. אפשר גם להקליט את הקול שלכם, או לשחק את השורה עם הפנים שלכם.</p>
+    <p class="fact">הקול: Kokoro. הפנים: LTX 2.3. אפקטים ומוזיקה מגיעים משני תוספים אופציונליים, MMAudio ו-ACE-Step.</p>
+    <button type="button" class="see" data-app="voice">איך זה נראה בתוכנה</button>
+  </div>
+  <div class="stage" id="talk">
+    <div class="live"><video playsinline preload="none" poster="../media/talk.jpg" data-src="../media/talk.mp4"></video>
+      <p class="line-said" dir="ltr" lang="en"><span>Good evening.</span> <span>I am a wizard.</span> <span>And this morning,</span> <span>I was one sentence.</span></p>
+      <button type="button" class="btn main hear">לשמוע אותו</button></div>
+  </div>
+</section>
+
+<section class="edit" id="edit">
+  <div class="say wide">
+    <h2>והכול נחת על ציר זמן אחד.</h2>
+    <p>אלה השוטים שראיתם עכשיו איך הם נעשים. סדרו אותם בסדר שלכם ולחצו על נגן.</p>
+  </div>
+  <div class="desk" dir="ltr">
+    <div class="stage view" id="desk"><div class="live"><video muted playsinline preload="none"></video><video muted playsinline preload="none"></video></div></div>
+    <div class="bar"><button type="button" class="btn main play">לנגן את העריכה שלי</button><button type="button" class="btn shuffle">לערבב</button><span class="clock" aria-hidden="true">0:00 / 0:26</span></div>
+    <div class="track"><div class="ruler" aria-hidden="true"></div><div class="clips" role="group" aria-label="והכול נחת על ציר זמן אחד."></div><canvas class="wave" height="44" aria-hidden="true"></canvas><i class="head" aria-hidden="true"></i></div>
+    <p class="keys" dir="rtl">גררו שוט, או בחרו אותו והשתמשו בחיצים.</p>
+  </div>
+  <div class="under"><p class="fact">באמיתי יש שכבות, keyframes, כתוביות, 224 מעברים ו-28 אפקטים. הוא גם יוצר שוט חדש, ממשיך שוט קיים, או מחבר שניים בעזרת AI.</p><button type="button" class="see" data-app="edit" data-stage="desk">איך זה נראה בתוכנה</button></div>
+  <p class="sr" aria-live="polite" id="told"></p>
+</section>
+
+<section class="film" id="film">
+  <div class="screen"><video playsinline preload="none" poster="../media/film.webp" data-film="../media/film.mp4"></video><button type="button" class="btn main">לנגן את הסרט</button></div>
+  <div class="film-say"><h2 dir="ltr">The Frog Who Lit the Moon</h2><div><p>דקה וארבעים שניות, שנעשו בבית על מחשב נייד עם 8GB של זיכרון גרפי. בלי צילומי מאגר ובלי אנשים אמיתיים.</p><p class="fact">תמונות: FLUX 3 Klein. וידאו: Wan 2.2 ו-LTX 2.3. טיסה: Deforum. ריקוד: AnimateDiff ו-Time Strata. עולמות: Simulation 360. קול: Kokoro. מוזיקה: ACE-Step. צלילים: MMAudio.</p></div></div>
+</section>
+
+<section class="why" id="why">
+  <div class="why-say">
+    <h2>למה הוא קיים</h2>
+    <blockquote><p>הספגטי של ה-nodes ב-ComfyUI עושה לי סחרחורת, אבל המנוע שלו מהיר ופשוט. Forge Studio מביא את המהירות והפשטות האלה לטאבים המוכרים של Forge.</p><footer><a href="https://github.com/Shai7net">Shai7net, היוצר של Forge Studio</a></footer></blockquote>
+  </div>
+  <div class="tangle" id="tangle" dir="ltr"><canvas aria-hidden="true"></canvas><button type="button" class="btn main pull">משכו את הקצה החופשי</button></div>
+  <dl class="beliefs"><div><dt>חלון אחד</dt><dd>מציירים תמונה, מזיזים אותה, ממשיכים אותה, חותכים, מוסיפים סאונד ומייצאים. כל תוצאה נגררת ישר אל הכלי הבא.</dd></div><div><dt>המחשב שלכם, הקבצים שלכם</dt><dd>הכול נוצר על המחשב שלכם, בלי קרדיטים ובלי מנוי. האינטרנט משמש להתקנה, להורדת מודלים ולבדיקת עדכונים.</dd></div><div><dt>קודם כול כרטיסים קטנים</dt><dd>כל חלק חדש נכתב ונמדד על כרטיס נייד של 8GB. כרטיסים גדולים פשוט מסיימים מוקדם יותר.</dd></div></dl>
+</section>
+
+<section class="time" id="time">
+  <h2>כמה זמן זה לוקח על 8GB</h2>
+  <p>נמדד על מחשב נייד אחד עם RTX 3070. מספרים אמיתיים, כדי שתדעו מתי להכין קפה.</p>
+  <ol class="bars" id="bars"><li style="--m:0.333"><span class="what">צילום<small>CyberRealistic, SD 1.5, 768×512</small></span><span class="lane"><i></i><b>פחות מ-20 שניות</b></span></li><li style="--m:0.500"><span class="what">תמונה מפורטת<small>FLUX 3 Klein, 1152×768</small></span><span class="lane"><i></i><b>30 שניות</b></span></li><li style="--m:1.000"><span class="what">דף דמות<small>FLUX 3 Klein</small></span><span class="lane"><i></i><b>בערך דקה</b></span></li><li style="--m:1.000"><span class="what">שינוי שמתארים במילים<small>FIBO 2.0 Edit</small></span><span class="lane"><i></i><b>בערך דקה</b></span></li><li style="--m:2.000"><span class="what">פוסטר עם כיתוב<small>Ideogram 4.6, 832×1216</small></span><span class="lane"><i></i><b>פחות מ-2 דקות</b></span></li><li style="--m:5.500"><span class="what">5 שניות וידאו עם סאונד<small>LTX 2.3, 1408×832</small></span><span class="lane"><i></i><b>5.5 דקות</b></span></li><li style="--m:6.000"><span class="what">5 שניות וידאו מתמונה<small>Wan 2.2, 1664×960</small></span><span class="lane"><i></i><b>בערך 6 דקות</b></span></li><li class="axis" aria-hidden="true"><span></span><span class="lane"><span style="--k:1">1 דק׳</span><span style="--k:2">2 </span><span style="--k:3">3 </span><span style="--k:4">4 </span><span style="--k:5">5 </span><span style="--k:6">6 דק׳</span></span></li></ol>
+</section>
+
+<section class="more" id="more">
+  <h2>גם זה בחלון</h2>
+  <div class="lists">
+    <div><h3>תמונות</h3><ul><li>Inpaint, ‏outpaint, ותמונה אחת בכל צורה</li><li>פוסטרים ושלטים עם כיתוב שיוצא נכון</li><li>ControlNet, ‏IP-Adapter ועורך תנוחות בתלת-ממד</li><li>גלריית LoRA ו-96 סגנונות מוכנים</li><li>הגדלה, תיקון פנים והסרת רקע</li></ul></div>
+    <div><h3>וידאו</h3><ul><li>פריים ראשון ואחרון, ועד שש תמונות בשוט אחד</li><li>עד ארבע דמויות וחפצים שלכם יחד</li><li>החלפת אדם או מקום בסרטון שצולם</li><li>תנועה חלקה יותר וגודל גדול יותר באותה לחיצה</li><li>סטוריבורד של פרקים, סצנות ושוטים</li></ul></div>
+    <div><h3>עבודה יומיומית</h3><ul><li>כותב פרומפטים שמבין כל שפה ולומד את הטעם שלכם</li><li>שמירה וטעינה של טאב שלם כמו שהוא</li><li>התוצאות האחרונות מתחת לכל טאב, מוכנות לגרירה</li><li>צבעים, תמונות ומילים משלכם על כל כפתור</li><li>אנגלית ועברית, וערכה לכל שפה אחרת</li></ul></div>
+  </div>
+  <p><a href="https://github.com/Shai7net/forge-studio/blob/main/docs/FEATURES.md">כל היכולות, המודלים והתוספים</a></p>
+</section>
+
+<section class="install" id="install">
+  <h2>התקנה</h2>
+  <div class="ways">
+    <div class="way first"><h3>עם Pinokio</h3><p>הדרך הקלה. Pinokio היא תוכנה חינמית שמתקינה בשבילכם תוכנות AI.</p><ol><li>מורידים את Pinokio מ-pinokio.co ומחפשים Forge Studio.</li><li>לוחצים Install ובוחרים מודלים.</li><li>לוחצים Start.</li></ol><a class="btn main" href="https://github.com/Shai7net/forge-studio-pinokio">לדף ההתקנה ב-Pinokio</a></div>
+    <div class="way"><h3>ידנית</h3><p>המתקין מביא Python ו-git משלו לתיקייה אחת, ולא משנה שום דבר אחר במחשב.</p><ol><li>מורידים את ה-ZIP ופותחים אותו בנתיב קצר, למשל C:\AI\ForgeStudio.</li><li>מפעילים את install.bat (בלינוקס: ‎‎./install.sh‎) ובוחרים חלקים ומודלים.</li><li>פותחים את Forge Studio מקיצור הדרך בשולחן העבודה.</li></ol><a class="btn" href="https://github.com/Shai7net/forge-studio/archive/refs/heads/main.zip">להורדת ה-ZIP</a>
+      <p class="git" dir="ltr"><code>git clone https://github.com/Shai7net/forge-studio</code><button type="button" class="link" id="copy">העתקה</button></p></div>
+    <div class="need"><h3>מה צריך</h3><ul><li>Windows 10 או 11, או לינוקס (חדש)</li><li>כרטיס NVIDIA עם 8GB זיכרון גרפי או יותר, כולל RTX 50</li><li>16GB זיכרון, ולווידאו 32GB או יותר</li><li>בערך 15GB בדיסק, ועוד המודלים שבוחרים: מ-1GB ועד כ-98GB</li></ul><p id="ver" data-v="0.1.21" data-d="2026-12-30"></p></div>
+  </div>
+</section>
+</main>
+
+<footer class="end">
+  <p>Forge Studio הוא קוד פתוח ברישיון AGPL-3.0. לכל מודל יש רישיון משלו, וחלקם לא מתירים שימוש מסחרי, אז כדאי לבדוק לפני שמוכרים את מה שיצרתם. השתמשו בתמונות, בקולות ובסרטונים של אנשים אמיתיים רק ברשותם.</p>
+  <nav aria-label="GitHub"><a href="https://github.com/Shai7net/forge-studio">GitHub</a><a href="https://github.com/Shai7net/forge-studio/blob/main/docs/FEATURES.md">כל מה שיש בו</a><a href="https://github.com/Shai7net/forge-studio/issues">דיווח על בעיה</a><a href="https://github.com/Shai7net/forge-studio/blob/main/THIRD_PARTY.md">רישיונות וקרדיטים</a><a href="https://github.com/sponsors/Shai7net">תמיכה בפרויקט</a></nav>
+</footer>
+
+<nav class="dock" id="dock" aria-label="הסרט עד עכשיו" dir="ltr"><ol><li><a href="#s0" title="האגם"><img src="../media/cut/pond.jpg" width="320" height="180" alt="האגם" loading="lazy"></a><span class="here" dir="auto">לכאן</span></li><li><a href="#s1" title="הספר"><img src="../media/cut/book.jpg" width="320" height="180" alt="הספר" loading="lazy"></a></li><li><a href="#s2" title="הדלת"><img src="../media/cut/door.jpg" width="320" height="180" alt="הדלת" loading="lazy"></a></li><li><a href="#s3" title="הטיסה"><img src="../media/cut/flight.jpg" width="320" height="180" alt="הטיסה" loading="lazy"></a></li><li><a href="#s4" title="שלושה עולמות"><img src="../media/cut/worlds.jpg" width="320" height="180" alt="שלושה עולמות" loading="lazy"></a></li><li><a href="#s5" title="גחליליות"><img src="../media/cut/fire.jpg" width="320" height="180" alt="גחליליות" loading="lazy"></a></li><li><a href="#s6" title="כל הרגעים"><img src="../media/cut/strata.jpg" width="320" height="180" alt="כל הרגעים" loading="lazy"></a></li><li><a href="#s7" title="הירח"><img src="../media/cut/moon.jpg" width="320" height="180" alt="הירח" loading="lazy"></a></li></ol><i class="head" aria-hidden="true"></i></nav>
+<script type="application/json" id="words">{"app_btn": "איך זה נראה בתוכנה", "app_back": "חזרה לתוצאה", "app_alt": "צילום מסך של הממשק האמיתי", "s7_play": "לשמוע אותו", "s7_stop": "עצירה", "ed_play": "לנגן את העריכה שלי", "ed_stop": "עצירה", "ed_moved": "{clip}, עכשיו מספר {n}", "why_do": "משכו את הקצה החופשי", "why_undo": "לסבך שוב", "in_copy": "העתקה", "in_copied": "הועתק", "ver": "הגרסה האחרונה: {v}, {d}", "clip0": "האגם", "clip1": "הספר", "clip2": "הדלת", "clip3": "הטיסה", "clip4": "שלושה עולמות", "clip5": "גחליליות", "clip6": "כל הרגעים", "clip7": "הירח", "n0": "משפט", "n1": "דמות", "n2": "תמונה", "n3": "תנועה", "n4": "טיסה", "n5": "עולמות", "n6": "קול", "n7": "עריכה"}</script>
+<script src="../site.js" defer></script>
+</body>
+</html>

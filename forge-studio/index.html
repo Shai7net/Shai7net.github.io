@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-base="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forge Studio: a free AI studio for pictures and video, on your own PC</title>
+<meta name="description" content="Free and open source. Draw a picture, make it move, give it a voice and cut the film, all in one window, on a PC with an 8 GB graphics card.">
+<meta name="theme-color" content="#E2E9E6">
+<link rel="canonical" href="https://shai7net.github.io/forge-studio/">
+<link rel="alternate" hreflang="en" href="https://shai7net.github.io/forge-studio/">
+<link rel="alternate" hreflang="he" href="https://shai7net.github.io/forge-studio/he/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Forge Studio: a free AI studio for pictures and video, on your own PC">
+<meta property="og:description" content="Free and open source. Draw a picture, make it move, give it a voice and cut the film, all in one window, on a PC with an 8 GB graphics card.">
+<meta property="og:image" content="https://shai7net.github.io/forge-studio/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/icon.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/frank-ruhl-libre-latin.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/assistant-latin.woff2">
+<link rel="preload" as="image" href="media/pond.webp">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="top">
+  <a class="brand" href="#main"><img src="media/icon.webp" width="40" height="40" alt=""><span>Forge Studio</span></a>
+  <nav aria-label="Forge Studio">
+    <a href="#s1">How it works</a><a href="#film">The film</a><a href="#time">On 8 GB</a><a href="#install">Install</a>
+  </nav>
+  <a class="other" href="he/" hreflang="he" lang="he">עברית</a>
+</header>
+
+<main id="main">
+<section class="hero" id="s0" data-clip="0">
+  <div class="hero-say">
+    <h1>From one sentence to a finished film, in one window.</h1>
+    <p class="lede">Forge Studio is a free, open-source AI studio for pictures and video. It runs on your own PC, and an 8 GB graphics card is enough.</p>
+    <p class="cta"><a class="btn main" href="#install">Install with Pinokio</a><a class="btn" href="https://github.com/Shai7net/forge-studio">Get it on GitHub</a></p>
+  </div>
+  <div class="hero-show">
+    <div class="frame" id="frame">
+      <video id="pond" muted loop playsinline preload="metadata" src="media/pond.mp4" aria-label="A crooked little house made from a tree stump, beside a forest pond under a full moon"></video>
+      <div class="pic" id="pic"><img src="media/pond.webp" width="1600" height="900" alt="A crooked little house made from a tree stump, beside a forest pond under a full moon" draggable="false"></div>
+    </div>
+    <p class="hint" id="hint"><span class="by-mouse">Forge Studio drew this picture. Drag it down to the timeline.</span><span class="by-touch">Forge Studio drew this picture. Tap it to send it to the timeline.</span> <button type="button" class="link" id="drop">Or drop it for me</button><span class="then" aria-live="polite">Now it is a shot. Scroll down to see how the rest of the film was made.</span></p>
+  </div>
+</section>
+
+<section class="step" id="s1" data-clip="1">
+  <div class="say">
+    <h2>He started as one sentence.</h2>
+    <p>Describe someone in any language, and Characters draws them from every side. The drawing goes along to every tool after it, so he stays the same frog in every shot.</p>
+    <p class="wrote" dir="ltr" lang="en" id="sentence">A <button type="button" data-at=".52,.52">plump, very old frog wizard</button> with <button type="button" data-at=".53,.275">glossy moss-green skin, a cream throat</button>, heavy eyelids over <button type="button" data-at=".55,.205">huge amber eyes</button> and a <button type="button" data-at=".55,.24">wry half smile</button>, in a <button type="button" data-at=".5,.62">worn indigo velvet robe</button> with <button type="button" data-at=".62,.88">a ragged silver hem</button>, <button type="button" data-at=".5,.1">a tall bent pointed hat with a wide brim</button>, and <button type="button" data-at=".115,.36">a crooked willow staff</button> that holds <button type="button" data-at=".155,.185">one small glowing drop</button>: a real film creature, photographed.</p>
+    <p class="fact">Drawn by FLUX 3 Klein in about a minute.</p>
+    <button type="button" class="see" data-app="character">See it in the app</button>
+  </div>
+  <div class="stage free" id="turn">
+    <div class="live" role="slider" tabindex="0" aria-label="Drag to turn him" aria-valuemin="0" aria-valuemax="360" aria-valuenow="0">
+      <img data-view="front" src="media/frog-front.webp" width="959" height="1200" alt="The frog wizard from the front, the side and the back" draggable="false">
+      <img data-view="side" src="media/frog-side.webp" width="541" height="1200" alt="" draggable="false">
+      <img data-view="back" src="media/frog-back.webp" width="927" height="1200" alt="" draggable="false">
+      <img data-view="side2" src="media/frog-side.webp" width="541" height="1200" alt="" draggable="false">
+      <i class="spot" aria-hidden="true"></i>
+    </div>
+    <p class="do">Drag to turn him</p>
+  </div>
+</section>
+
+<section class="step" id="s2" data-clip="2">
+  <div class="say">
+    <h2>Then somebody asked the picture to move.</h2>
+    <p>Give Video Studio a picture and write what happens next. The same tab makes video from words alone, changes the place around people, and puts your character into a video you filmed.</p>
+    <p class="wrote" dir="ltr" lang="en">The old frog wizard turns the brass handle and pulls the round green door open, warm golden light pours out over him.</p>
+    <p class="fact">Made by Wan 2.2. Five seconds take about 6 minutes on 8 GB.</p>
+    <button type="button" class="see" data-app="door">See it in the app</button>
+  </div>
+  <div class="stage" id="door">
+    <div class="live"><video muted playsinline preload="none" poster="media/door.webp" data-src="media/door.mp4"></video>
+      <label class="scrub"><span>Open the door</span><input type="range" min="0" max="1000" value="0" dir="ltr"></label></div>
+  </div>
+</section>
+
+<section class="step" id="s3" data-clip="3">
+  <div class="say">
+    <h2>For flying, you draw the way.</h2>
+    <p>Deforum moves a camera through a world while it draws it. In Map Key you draw the route as seen from above. This is the route of this very flight: pull the camera along it.</p>
+    <p class="fact">Audio Keyframes can move the camera to a song instead.</p>
+    <button type="button" class="see" data-app="flight">See it in the app</button>
+  </div>
+  <div class="stage" id="flight">
+    <div class="live"><video muted playsinline preload="none" poster="media/cut/flight.jpg" data-src="media/flight.mp4"></video>
+      <div class="map" dir="ltr"><svg viewBox="150 92 380 588" role="slider" tabindex="0" aria-label="Camera along the route" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><g class="grid"></g><path class="way"/><path class="gone"/><g class="pts"></g><g class="cam"><circle r="34"/><path d="M0-19 13 13 0 6-13 13Z"/></g></svg></div></div>
+  </div>
+</section>
+
+<section class="worlds" id="s4" data-clip="4">
+  <div class="say wide">
+    <h2>He walked through three worlds.</h2>
+    <p>Simulation 360 draws a whole place around you. Hang a gate in one place and it opens into the next. Look around, then walk through.</p>
+  </div>
+  <div class="stage full" id="pano">
+    <div class="live"><canvas role="img" aria-label="Looking into a drowned cathedral through a gate that stands in a desert of green glass"></canvas><p class="do">Drag to look around</p><button type="button" class="btn main walk">Walk through the gate</button></div>
+  </div>
+  <div class="under"><p class="fact">Three pictures drawn by Forge Studio, shown live by your browser. In the app a world can also have rain, objects, talking characters and a recorded camera.</p><button type="button" class="see" data-app="worlds" data-stage="pano">See it in the app</button></div>
+</section>
+
+<section class="step flip" id="s5" data-clip="5">
+  <div class="say">
+    <h2>He danced once. The dance changed clothes.</h2>
+    <p>AnimateDiff takes only the movement from a video. His silhouette becomes a mask, and the mask is filled with whatever you ask for. He got fireflies.</p>
+    <p class="fact">One dance, three layers, frame by frame.</p>
+    <button type="button" class="see" data-app="fire">See it in the app</button>
+  </div>
+  <div class="stage" id="wipe">
+    <div class="live" dir="ltr"><canvas width="960" height="540"></canvas><video muted loop playsinline preload="none" data-src="media/dance3.mp4"></video>
+      <span class="tag a">The dance</span><span class="tag b">Its silhouette</span><span class="tag c">Fireflies</span>
+      <button type="button" class="line" role="slider" aria-label="The dance / Its silhouette" aria-valuemin="0" aria-valuemax="100"></button><button type="button" class="line" role="slider" aria-label="Its silhouette / Fireflies" aria-valuemin="0" aria-valuemax="100"></button></div>
+  </div>
+</section>
+
+<section class="strata" id="s6" data-clip="6">
+  <div class="stage night" id="chain">
+    <div class="live"><canvas role="img" aria-label="Then every moment of it was kept."></canvas></div>
+  </div>
+  <div class="say over">
+    <h2>Then every moment of it was kept.</h2>
+    <p>Time Strata cuts the dancer out of every frame and stands the frames one behind the other. A few seconds become something you can walk around.</p>
+    <label class="spread"><span>One moment</span><input type="range" min="0" max="100" value="0" aria-label="How far apart the moments stand" dir="ltr"><span>All of them</span></label>
+    <p class="fact">A small one with 32 moments, drawn live by your browser. The one in the film has 241.</p>
+    <button type="button" class="see" data-app="strata" data-stage="chain">See it in the app</button>
+  </div>
+  <p class="do">Drag to walk around it</p>
+</section>
+
+<section class="step" id="s7" data-clip="7">
+  <div class="say">
+    <h2>Even his voice was typed.</h2>
+    <p>Write a line, choose a voice, and the face follows it: lips, breath and all. Or record your own voice, or act the line with your own face.</p>
+    <p class="fact">Voice by Kokoro, face by LTX 2.3. Sound effects and music come from two optional add-ons, MMAudio and ACE-Step.</p>
+    <button type="button" class="see" data-app="voice">See it in the app</button>
+  </div>
+  <div class="stage" id="talk">
+    <div class="live"><video playsinline preload="none" poster="media/talk.jpg" data-src="media/talk.mp4"></video>
+      <p class="line-said" dir="ltr" lang="en"><span>Good evening.</span> <span>I am a wizard.</span> <span>And this morning,</span> <span>I was one sentence.</span></p>
+      <button type="button" class="btn main hear">Hear him</button></div>
+  </div>
+</section>
+
+<section class="edit" id="edit">
+  <div class="say wide">
+    <h2>And it all landed on one timeline.</h2>
+    <p>These are the shots you just watched being made. Put them in your own order and press play.</p>
+  </div>
+  <div class="desk" dir="ltr">
+    <div class="stage view" id="desk"><div class="live"><video muted playsinline preload="none"></video><video muted playsinline preload="none"></video></div></div>
+    <div class="bar"><button type="button" class="btn main play">Play your cut</button><button type="button" class="btn shuffle">Shuffle</button><span class="clock" aria-hidden="true">0:00 / 0:26</span></div>
+    <div class="track"><div class="ruler" aria-hidden="true"></div><div class="clips" role="group" aria-label="And it all landed on one timeline."></div><canvas class="wave" height="44" aria-hidden="true"></canvas><i class="head" aria-hidden="true"></i></div>
+    <p class="keys" dir="ltr">Drag a shot, or select it and use the arrow keys.</p>
+  </div>
+  <div class="under"><p class="fact">The real one has layers, keyframes, captions, 224 transitions and 28 effects. It can also make a new shot, continue one, or join two of them with AI.</p><button type="button" class="see" data-app="edit" data-stage="desk">See it in the app</button></div>
+  <p class="sr" aria-live="polite" id="told"></p>
+</section>
+
+<section class="film" id="film">
+  <div class="screen"><video playsinline preload="none" poster="media/film.webp" data-film="media/film.mp4"></video><button type="button" class="btn main">Play the film</button></div>
+  <div class="film-say"><h2 dir="ltr">The Frog Who Lit the Moon</h2><div><p>A minute and forty seconds, made at home on a laptop with 8 GB of video memory. No stock footage and no real people.</p><p class="fact">Pictures: FLUX 3 Klein. Video: Wan 2.2 and LTX 2.3. Flight: Deforum. Dance: AnimateDiff and Time Strata. Worlds: Simulation 360. Voice: Kokoro. Music: ACE-Step. Sounds: MMAudio.</p></div></div>
+</section>
+
+<section class="why" id="why">
+  <div class="why-say">
+    <h2>Why it exists</h2>
+    <blockquote><p>ComfyUI&#x27;s spaghetti of nodes makes me dizzy, but its engine is fast and simple. Forge Studio takes that speed and simplicity into Forge&#x27;s familiar tabs.</p><footer><a href="https://github.com/Shai7net">Shai7net, who makes Forge Studio</a></footer></blockquote>
+  </div>
+  <div class="tangle" id="tangle" dir="ltr"><canvas aria-hidden="true"></canvas><button type="button" class="btn main pull">Pull the loose end</button></div>
+  <dl class="beliefs"><div><dt>One window</dt><dd>Draw a picture, animate it, continue it, cut it, add sound and export. Every result can be dragged straight into the next tool.</dd></div><div><dt>Your PC, your files</dt><dd>Everything is made on your computer, with no credits and no subscription. The internet is for installing, downloading models and checking for updates.</dd></div><div><dt>Small cards first</dt><dd>Every new part was written and measured on an 8 GB laptop card. Bigger cards simply finish sooner.</dd></div></dl>
+</section>
+
+<section class="time" id="time">
+  <h2>How long it takes on 8 GB</h2>
+  <p>Measured on one laptop with an RTX 3070. Real numbers, so you know when to make coffee.</p>
+  <ol class="bars" id="bars"><li style="--m:0.333"><span class="what">A photograph<small>CyberRealistic, SD 1.5, 768×512</small></span><span class="lane"><i></i><b>under 20 s</b></span></li><li style="--m:0.500"><span class="what">A detailed picture<small>FLUX 3 Klein, 1152×768</small></span><span class="lane"><i></i><b>30 s</b></span></li><li style="--m:1.000"><span class="what">A character sheet<small>FLUX 3 Klein</small></span><span class="lane"><i></i><b>about a minute</b></span></li><li style="--m:1.000"><span class="what">A change you describe<small>FIBO 2.0 Edit</small></span><span class="lane"><i></i><b>about a minute</b></span></li><li style="--m:2.000"><span class="what">A poster with lettering<small>Ideogram 4.6, 832×1216</small></span><span class="lane"><i></i><b>under 2 min</b></span></li><li style="--m:5.500"><span class="what">5 s of video with sound<small>LTX 2.3, 1408×832</small></span><span class="lane"><i></i><b>5.5 min</b></span></li><li style="--m:6.000"><span class="what">5 s of video from a picture<small>Wan 2.2, 1664×960</small></span><span class="lane"><i></i><b>about 6 min</b></span></li><li class="axis" aria-hidden="true"><span></span><span class="lane"><span style="--k:1">1 min</span><span style="--k:2">2 </span><span style="--k:3">3 </span><span style="--k:4">4 </span><span style="--k:5">5 </span><span style="--k:6">6 min</span></span></li></ol>
+</section>
+
+<section class="more" id="more">
+  <h2>Also in the window</h2>
+  <div class="lists">
+    <div><h3>Pictures</h3><ul><li>Inpaint, outpaint, and one picture in any shape</li><li>Posters and signs with lettering that comes out right</li><li>ControlNet, IP-Adapter and a 3D pose editor</li><li>A LoRA gallery and 96 ready styles</li><li>Enlarging, face repair and background removal</li></ul></div>
+    <div><h3>Video</h3><ul><li>First and last frame, and up to six pictures in one shot</li><li>Up to four of your characters and objects together</li><li>Replace a person or the place in a filmed video</li><li>Smoother motion and larger size in the same press</li><li>A storyboard of episodes, scenes and shots</li></ul></div>
+    <div><h3>Everyday work</h3><ul><li>A prompt writer that takes any language and learns your taste</li><li>Save and load a whole tab as it stands</li><li>Your latest results under every tab, ready to drag</li><li>Your own colours, pictures and words on every button</li><li>English and Hebrew, and a kit for any other language</li></ul></div>
+  </div>
+  <p><a href="https://github.com/Shai7net/forge-studio/blob/main/docs/FEATURES.md">Every capability, model and extension</a></p>
+</section>
+
+<section class="install" id="install">
+  <h2>Install it</h2>
+  <div class="ways">
+    <div class="way first"><h3>With Pinokio</h3><p>The easiest way. Pinokio is a free app that installs AI programs for you.</p><ol><li>Get Pinokio from pinokio.co and search for Forge Studio.</li><li>Press Install and choose the models you want.</li><li>Press Start.</li></ol><a class="btn main" href="https://github.com/Shai7net/forge-studio-pinokio">Open the Pinokio launcher</a></div>
+    <div class="way"><h3>By hand</h3><p>The installer brings its own Python and git into one folder and changes nothing else on your PC.</p><ol><li>Download the ZIP and unpack it to a short path, such as C:\AI\ForgeStudio.</li><li>Run install.bat (on Linux, ./install.sh) and choose parts and models.</li><li>Open Forge Studio from the shortcut on your desktop.</li></ol><a class="btn" href="https://github.com/Shai7net/forge-studio/archive/refs/heads/main.zip">Download the ZIP</a>
+      <p class="git" dir="ltr"><code>git clone https://github.com/Shai7net/forge-studio</code><button type="button" class="link" id="copy">Copy</button></p></div>
+    <div class="need"><h3>What you need</h3><ul><li>Windows 10 or 11, or Linux (new)</li><li>An NVIDIA card with 8 GB of video memory or more, RTX 50 included</li><li>16 GB of memory, 32 GB or more for video</li><li>About 15 GB of disk, plus the models you choose: from 1 GB to about 98 GB</li></ul><p id="ver" data-v="0.1.21" data-d="2026-12-30"></p></div>
+  </div>
+</section>
+</main>
+
+<footer class="end">
+  <p>Forge Studio is open source under AGPL-3.0. Each model has its own license, and some do not allow commercial use, so check before you sell what you make. Please use pictures, voices and videos of real people only with their permission.</p>
+  <nav aria-label="GitHub"><a href="https://github.com/Shai7net/forge-studio">GitHub</a><a href="https://github.com/Shai7net/forge-studio/blob/main/docs/FEATURES.md">Everything in it</a><a href="https://github.com/Shai7net/forge-studio/issues">Report a problem</a><a href="https://github.com/Shai7net/forge-studio/blob/main/THIRD_PARTY.md">Licenses and credits</a><a href="https://github.com/sponsors/Shai7net">Support the project</a></nav>
+</footer>
+
+<nav class="dock" id="dock" aria-label="The film so far" dir="ltr"><ol><li><a href="#s0" title="The pond"><img src="media/cut/pond.jpg" width="320" height="180" alt="The pond" loading="lazy"></a><span class="here" dir="auto">Drop it here</span></li><li><a href="#s1" title="The book"><img src="media/cut/book.jpg" width="320" height="180" alt="The book" loading="lazy"></a></li><li><a href="#s2" title="The door"><img src="media/cut/door.jpg" width="320" height="180" alt="The door" loading="lazy"></a></li><li><a href="#s3" title="The flight"><img src="media/cut/flight.jpg" width="320" height="180" alt="The flight" loading="lazy"></a></li><li><a href="#s4" title="Three worlds"><img src="media/cut/worlds.jpg" width="320" height="180" alt="Three worlds" loading="lazy"></a></li><li><a href="#s5" title="Fireflies"><img src="media/cut/fire.jpg" width="320" height="180" alt="Fireflies" loading="lazy"></a></li><li><a href="#s6" title="Every moment"><img src="media/cut/strata.jpg" width="320" height="180" alt="Every moment" loading="lazy"></a></li><li><a href="#s7" title="The moon"><img src="media/cut/moon.jpg" width="320" height="180" alt="The moon" loading="lazy"></a></li></ol><i class="head" aria-hidden="true"></i></nav>
+<script type="application/json" id="words">{"app_btn": "See it in the app", "app_back": "Back to the result", "app_alt": "Screenshot of the real interface", "s7_play": "Hear him", "s7_stop": "Stop", "ed_play": "Play your cut", "ed_stop": "Stop", "ed_moved": "{clip}, now number {n}", "why_do": "Pull the loose end", "why_undo": "Tangle it again", "in_copy": "Copy", "in_copied": "Copied", "ver": "Latest version: {v}, {d}", "clip0": "The pond", "clip1": "The book", "clip2": "The door", "clip3": "The flight", "clip4": "Three worlds", "clip5": "Fireflies", "clip6": "Every moment", "clip7": "The moon", "n0": "Sentence", "n1": "Character", "n2": "Picture", "n3": "Motion", "n4": "Flight", "n5": "Worlds", "n6": "Voice", "n7": "Edit"}</script>
+<script src="site.js" defer></script>
+</body>
+</html>
